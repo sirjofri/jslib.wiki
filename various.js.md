@@ -1,5 +1,3 @@
-# various.js
-
 This is a collection of useful functions/modifications to use with javascript.
 
 ## `HTMLCollection.prototype.foreach()`
